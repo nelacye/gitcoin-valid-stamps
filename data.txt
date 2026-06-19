@@ -15,3 +15,4 @@
 Запись 52 - GUID: 9ff53ed3-28c5-4bbd-8d25-2ea103e5924c
 Запись 51 - GUID: 8bbf0d03-f9be-4aaf-8363-2f291d4c1279
 Запись 50 - GUID: 824cca7b-ea51-4092-bc49-6682092eb68e
+Запись 49 - GUID: cb8e87a1-7cbf-4642-b12c-84933c74f5c8
