@@ -29,3 +29,4 @@
 Запись 38 - GUID: 5dc4dbd1-7be3-450c-b4cb-4e49dbc09e84
 Запись 37 - GUID: 098ae8de-51ab-4446-8df1-7b322ad42ba4
 Запись 36 - GUID: f75897c5-7745-438c-9a20-0ddbaf889cae
+Запись 35 - GUID: 6a23110e-e22b-40dc-bb55-e7357eba64fa
