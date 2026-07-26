@@ -52,3 +52,4 @@
 Запись 15 - GUID: c947f1f2-afb9-41f7-9b9e-ade45d55afe5
 Запись 14 - GUID: 1520f503-5ac0-4733-8b30-de2d3c6c53b7
 Запись 13 - GUID: 3d99c2cd-03b2-42a6-93f2-1abadf97a4ae
+Запись 12 - GUID: 3e332bfd-57f1-46e6-81d5-667ba4052494
