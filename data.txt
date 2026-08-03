@@ -60,3 +60,4 @@
 Запись 7 - GUID: 6a735d27-6f94-4747-ae2d-a0ae4b6073da
 Запись 6 - GUID: 3643e1cc-9469-4fce-bedb-0060c93a8e20
 Запись 5 - GUID: b662565c-dfda-41bf-91ad-965c19379cdc
+Запись 4 - GUID: 3266b191-ab3c-4b09-b471-b7d528da3b1d
