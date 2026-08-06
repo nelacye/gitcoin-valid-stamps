@@ -63,3 +63,4 @@
 Запись 4 - GUID: 3266b191-ab3c-4b09-b471-b7d528da3b1d
 Запись 3 - GUID: 9d3cffae-fa34-43fb-adce-4ef53af74c04
 Запись 2 - GUID: 40a88a64-d6a7-4a71-bd25-6d6753c71d27
+Запись 1 - GUID: 9c69241b-b938-493f-a992-8e80f79ff0f7
